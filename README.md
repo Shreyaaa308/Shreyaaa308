@@ -1,9 +1,10 @@
-
-# Hi, I'm Shreya Arya
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=A855F7&center=false&vCenter=true&width=550&lines=Hi%2C+I'm+Shreya+Arya;Computer+Science+Undergraduate;Exploring+Software+%26+Open+Source)](https://git.io/typing-svg)
 
 **Computer Science Undergraduate | Software Engineering | Open Source**
 
 I'm a B.Tech CSE student exploring software engineering, backend development and open source. I enjoy solving problems, learning how systems work, and building practical things as I grow.
+
+![Profile Views](https://komarev.com/ghpvc/?username=Shreyaaa308&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
 
 ---
 
@@ -14,8 +15,6 @@ I'm a B.Tech CSE student exploring software engineering, backend development and
 - Interested in AI/ML and computer science research.
 - Strengthening my Data Structures and Algorithms skills.
 - Exploring open-source development.
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=Shreyaaa308&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
 
 ## ◈ Technologies & Tools
 
