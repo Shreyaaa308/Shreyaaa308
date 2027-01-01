@@ -1,24 +1,27 @@
-
 # Hi, I'm Shreya Arya
 
-I'm a Computer Science undergraduate interested in software development, problem-solving and exploring how technology can be used to build useful solutions.
+**Computer Science Undergraduate | Exploring Software Engineering & Open Source**
+
+I'm interested in software development, problem-solving, and building useful solutions. Currently learning, experimenting, and improving my skills one step at a time.
 
 ### About Me
 
 - Pursuing B.Tech in Computer Science and Engineering.
-- Interested in software engineering, backend development and AI/ML.
+- Exploring software engineering and backend development.
+- Interested in AI/ML and computer science research.
 - Currently strengthening my Data Structures and Algorithms skills.
-- Exploring open-source development and computer science research.
-- Always curious to learn, experiment and build.
+- Exploring open-source development.
 
 ### Technologies & Tools
 
-![Technologies](https://skillicons.dev/icons?i=cpp,python,java,js,fastapi,mysql,git,github&perline=8)
-
-### GitHub Contributions
-
-
-![3D GitHub Contributions](./profile-3d-contrib/profile-night-view.svg)
+![C++](https://skillicons.dev/icons?i=cpp)
+![Python](https://skillicons.dev/icons?i=python)
+![Java](https://skillicons.dev/icons?i=java)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
 
 ### Connect
 
