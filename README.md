@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./shreya-github-banner.png"
+       alt="Shreya Arya - Computer Science Undergraduate"
+       width="100%" />
+</p>
 # Hi, I'm Shreya Arya
 
 **Computer Science Undergraduate | Exploring Software Engineering & Open Source**
