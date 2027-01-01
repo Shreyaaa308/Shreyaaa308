@@ -17,7 +17,8 @@ I'm a Computer Science undergraduate interested in software development, problem
 
 ### GitHub Contributions
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Shreyaaa308/Shreyaaa308/output/github-contribution-grid-snake.svg)
+
+![3D GitHub Contributions](./profile-3d-contrib/profile-night-view.svg)
 
 ### Connect
 
