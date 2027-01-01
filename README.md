@@ -3,9 +3,6 @@
        alt="Shreya Arya - Computer Science Undergraduate"
        width="100%" />
 </p>
-# Hi, I'm Shreya Arya
-
-**Computer Science Undergraduate | Exploring Software Engineering & Open Source**
 
 I'm interested in software development, problem-solving, and building useful solutions. Currently learning, experimenting, and improving my skills one step at a time.
 
