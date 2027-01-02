@@ -8,7 +8,7 @@ I'm a B.Tech CSE student exploring software engineering, backend development and
 ![Profile Views](https://komarev.com/ghpvc/?username=Shreyaaa308&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
 
 <br clear="right"/>
----
+
 ## ◈ About Me
 
 - Pursuing B.Tech in Computer Science and Engineering.
