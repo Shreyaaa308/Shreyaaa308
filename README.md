@@ -29,8 +29,8 @@ I'm a B.Tech CSE student exploring software engineering, backend development and
 ![Contribution Snake](https://raw.githubusercontent.com/Shreyaaa308/Shreyaaa308/output/github-contribution-grid-snake-dark.svg)
 
 ---
-
 ## ◈ Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shreyaaa308)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreya-arya-8a0b2b356/)
+[![Email](https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreya.workbv29@gmail.com)
