@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=A855F7&center=false&vCenter=true&width=550&lines=Hi%2C+I'm+Shreya+Arya;Computer+Science+Undergraduate;Exploring+Software+%26+Open+Source)](https://git.io/typing-svg)
 
-<img align="right" width="300" src="./shreya_code_workspace(1).gif" />
+<img align="right" width="300" src="./shreya_code_workspace.gif" />
 **Computer Science Undergraduate | Software Engineering | Open Source**
 
 I'm a B.Tech CSE student exploring software engineering, backend development and open source. I enjoy solving problems, learning how systems work, and building practical things as I grow.
