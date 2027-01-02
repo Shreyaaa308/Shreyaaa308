@@ -9,7 +9,6 @@ I'm a B.Tech CSE student exploring software engineering, backend development and
 
 <br clear="right"/>
 ---
-
 ## ◈ About Me
 
 - Pursuing B.Tech in Computer Science and Engineering.
